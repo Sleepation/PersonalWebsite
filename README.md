@@ -36,7 +36,7 @@ Include screenshots or GIFs showing the changes.
 
 Explain how you tested your changes.
 
-- [ ] Verified locally.
+- [x] Verified locally.
 - [ ] Tested relevant functionality.
 - [ ] Checked edge cases.
 - [ ] Confirmed no existing functionality was broken.
