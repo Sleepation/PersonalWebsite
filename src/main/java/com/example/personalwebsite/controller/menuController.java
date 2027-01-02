@@ -23,11 +23,16 @@ public class menuController {
     @GetMapping("/projects")
     public String projectsMenu(){return "redirect:/html/projects.html";}
 
+    @GetMapping("/hackathons")
+    public String hackathonsMenu(){return "redirect:/html/hackathons.html";}
+
     @GetMapping("/experience")
     public String experienceMenu(){return "redirect:/html/experience.html";}
 
     @GetMapping("/contact")
     public String contactMenu(){return "redirect:/html/contact.html";}
+
+
 
     @GetMapping("/webGL")
     public String webGLTest(){
